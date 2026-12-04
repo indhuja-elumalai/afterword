@@ -1,0 +1,55 @@
+# Official sources for claim playbooks. Public documents only.
+# Each entry: id, institution, asset_type, url, notes.
+# Kiro: use the `fetch` MCP tool to open each HTML page and confirm it covers deceased/nominee claims.
+# PDFs are downloaded and parsed by `npm run rag:ingest`.
+
+- id: rbi-deceased-depositors
+  institution: ALL_BANKS
+  asset_type: bank_deposit
+  url: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12901&Mode=0
+  notes: RBI direction on settling deceased depositors' claims (applies to every bank)
+
+- id: sbi-faq-deceased
+  institution: SBI
+  asset_type: bank_deposit
+  url: https://www.sbi.co.in/web/faq-s/faq-deceased-accounts
+
+- id: sbi-crcf-faq
+  institution: SBI
+  asset_type: bank_deposit
+  url: https://crcf.sbi.co.in/ccf/Forms/FREQUENTLY%20ASKED%20QUESTIONS.pdf
+  notes: SBI online Deceased Claim Settlement portal FAQ
+
+- id: hdfc-bank-deceased-casa-deposits
+  institution: HDFC_BANK
+  asset_type: bank_deposit
+  url: https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/our-corporate-commitment/Deceased_Claim_Process_CASA_and_Deposits.pdf
+
+- id: lic-download-forms
+  institution: LIC
+  asset_type: life_insurance
+  url: https://licindia.in/web/guest/download-forms
+  notes: LIC claim forms page; confirm death-claim documents with fetch
+
+- id: epfo-claim-sop
+  institution: EPFO
+  asset_type: provident_fund
+  url: https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/Manual_SOP_ClaimSettlement.pdf
+  notes: Covers death claims (Form 20, 5IF, 10D composite form)
+
+- id: epfo-form-5if-instructions
+  institution: EPFO
+  asset_type: provident_fund
+  url: https://epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/Form5IF_Instructions_Eng.pdf
+
+- id: amfi-transmission-form-3
+  institution: MUTUAL_FUNDS
+  asset_type: mutual_fund
+  url: https://www.amfiindia.com/uploads/FORM_3_Transmission_Request_Form_R_e7d0c07fb9.pdf
+  notes: AMFI standard transmission request form used by CAMS/KFintech-serviced funds
+
+- id: sebi-transmission-2026
+  institution: MUTUAL_FUNDS
+  asset_type: mutual_fund
+  url: https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1784869499027.pdf
+  notes: SEBI procedure for transmission of securities incl. MF units

@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# next / vercel
+.next/
+out/
+.vercel/
+
+# env (never commit secrets)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# misc
+.DS_Store
+*.log
+coverage/
+
+# NOTE: .kiro/ must NOT be ignored. Judges check it.
